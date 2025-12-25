@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valentina</title>
+
+<style>
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(160deg, #4a0f1b, #7a1f2b, #b23a48);
+    font-family: Georgia, serif;
+    color: #ffe6ea;
+}
+
+.card {
+    background-color: rgba(0, 0, 0, 0.55);
+    padding: 40px 30px;
+    border-radius: 20px;
+    max-width: 720px;
+    width: 90%;
+    text-align: center;
+    box-shadow: 0 0 35px rgba(255, 120, 140, 0.35);
+}
+
+h1 {
+    margin-top: 0;
+    font-weight: normal;
+    font-size: 2em;
+    letter-spacing: 1px;
+}
+
+p {
+    white-space: pre-line;
+    line-height: 1.9;
+    font-size: 1.08em;
+}
+
+button {
+    margin-top: 30px;
+    padding: 12px 34px;
+    border: none;
+    border-radius: 30px;
+    background-color: #ffe6ea;
+    color: #7a1f2b;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+.reveal {
+    opacity: 0;
+    transform: translateY(15px);
+    transition: all 1s ease;
+    margin-top: 25px;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.spotify {
+    margin-top: 20px;
+    padding: 10px 24px;
+    border-radius: 25px;
+    text-decoration: none;
+    border: 1px solid #ffe6ea;
+    color: #ffe6ea;
+    display: inline-block;
+}
+
+.firma {
+    margin-top: 40px;
+    font-size: 0.9em;
+    opacity: 0.8;
+    font-style: italic;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>Valentina</h1>
+
+<p>
+Valentina,
+
+No sé en qué momento pasó,
+pero un día empecé a pensarte con cuidado,
+como se cuida algo que importa.
+
+No llegaste haciendo ruido,
+llegaste haciendo hogar.
+Y desde entonces,
+todo se siente un poco más bonito.
+
+No escribo para pedirte nada.
+Escribo porque lo siento
+y porque callarlo ya no me nace.
+
+Me gusta quién eres,
+cómo miras,
+cómo incluso el silencio contigo
+se siente acompañado.
+
+No necesito promesas.
+Solo decirte la verdad,
+con respeto,
+con calma,
+y con el corazón abierto.
+</p>
+
+<button onclick="mostrar()">Lee esto solo si te nace</button>
+
+<div id="confesion" class="reveal">
+No sé amar a medias.<br>
+Y sin darme cuenta,<br>
+empecé a amarte a ti.
+</div>
+
+<div id="spotify" class="reveal">
+<a
+  class="spotify"
+  href="https://open.spotify.com/playlist/2afCyNhyQNIgepdeBMdI7s?si=584cbd56ee444d53"
+  target="_blank">
+Si algún día quieres escuchar lo que pensé para ti 🎧
+</a>
+</div>
+
+<div id="firma" class="reveal firma">
+Con cariño,<br>
+— Juan
+</div>
+
+</div>
+
+<script>
+function mostrar() {
+    document.getElementById("confesion").classList.add("show");
+    document.getElementById("spotify").classList.add("show");
+    document.getElementById("firma").classList.add("show");
+}
+</script>
+
+</body>
+</html>
